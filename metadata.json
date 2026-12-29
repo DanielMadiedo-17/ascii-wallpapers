@@ -1,0 +1,8 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Id": "com.daniel.asciiwall",
+    "Name": "ASCII Wall"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
