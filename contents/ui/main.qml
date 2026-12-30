@@ -5,7 +5,9 @@ WallpaperItem {
     id: root
 
     // Add new backgrounds here (file name without .qml)
-    readonly property var backgrounds: ["Fade", "Rings", "Flowers"]
+    // TODO: make Sea and flowfield interactive, (SEA will have a lighthouse that follows the mouse)
+    // FlowField tbd
+    readonly property var backgrounds: ["Fade", "Rings", "Flowers", "Sea", "FlowField"]
     readonly property int current: root.configuration.Background % backgrounds.length
 
     property real mx: -1000
