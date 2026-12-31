@@ -27,7 +27,12 @@ Item {
             const ctx = getContext("2d")
             ctx.reset()
 
-            const frame = scene.draw(scene.time)
+            // Cursor position in cell units (canvas.x/y account for the cropping)
+            const pointer = scene.mx <= -1000 ? null : {
+                x: (scene.mx - canvas.x) / scene.cellW,
+                y: (scene.my - canvas.y) / scene.cellH
+            }
+            const frame = scene.draw(scene.time, pointer)
             const plain = typeof frame === "string"
             const text = (plain ? frame : frame.text).split("\n")
             const keys = plain ? [] : frame.color.split("\n")
